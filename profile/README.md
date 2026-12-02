@@ -53,7 +53,7 @@ Networks and clouds can vanish when they are needed most. Data stays with its ow
 <tr>
 <td><a href="https://kairodynedynamics.com/kairomesh"><b>KairoMesh</b></a></td>
 <td>When the network is down, the call for help still reaches the authority. Phones carry each other's sealed calls over Bluetooth until one gets online.</td>
-<td><code>research prototype</code></td>
+<td><code>prototype</code></td>
 </tr>
 <tr>
 <td><b>Next</b></td>
