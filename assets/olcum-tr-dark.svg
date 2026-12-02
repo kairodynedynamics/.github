@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="839" height="319" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="32" y="44" font-size="18" font-weight="600" fill="#f1f4f5">Enkaz altından gelen çağrıların kuruma ulaşma oranı</text>
+<text x="32" y="68" font-size="13" fill="#8b949e">Deprem simülasyonu · 2 × 2 km · 4.000 kişi · ürünün kendi düğüm kodu</text>
+<text x="32" y="126" font-size="14" fill="#f1f4f5">Bugün (KairoMesh yok)</text>
+<rect x="300" y="112" width="440" height="20" rx="4" fill="#161b22"/>
+<rect x="300" y="112" width="149.6" height="20" rx="4" fill="#2a6b55"/>
+<text x="754" y="127" font-size="14" font-weight="600" fill="#f1f4f5">%34</text>
+<text x="300" y="148" font-size="11.5" fill="#8b949e">3 saatte: %0</text>
+<text x="32" y="182" font-size="14" fill="#f1f4f5">Telefonların %10'unda</text>
+<rect x="300" y="168" width="440" height="20" rx="4" fill="#161b22"/>
+<rect x="300" y="168" width="396.0" height="20" rx="4" fill="#2a6b55"/>
+<rect x="300" y="168" width="233.2" height="20" rx="4" fill="#4fd1a1"/>
+<text x="754" y="183" font-size="14" font-weight="600" fill="#f1f4f5">%90</text>
+<text x="300" y="204" font-size="11.5" fill="#8b949e">3 saatte: %53</text>
+<text x="32" y="238" font-size="14" fill="#f1f4f5">Telefonların %20'sinde</text>
+<rect x="300" y="224" width="440" height="20" rx="4" fill="#161b22"/>
+<rect x="300" y="224" width="409.2" height="20" rx="4" fill="#2a6b55"/>
+<rect x="300" y="224" width="316.8" height="20" rx="4" fill="#4fd1a1"/>
+<text x="754" y="239" font-size="14" font-weight="600" fill="#f1f4f5">%93</text>
+<text x="300" y="260" font-size="11.5" fill="#8b949e">3 saatte: %72</text>
+<rect x="32" y="284" width="12" height="12" rx="3" fill="#4fd1a1"/><text x="50" y="294" font-size="12" fill="#8b949e">3 saat</text>
+<rect x="120" y="284" width="12" height="12" rx="3" fill="#2a6b55"/><text x="138" y="294" font-size="12" fill="#8b949e">12 saat</text>
+<text x="808" y="294" font-size="12" fill="#8b949e" text-anchor="end">Simülasyon sonucudur; saha testi yapılmadı.</text>
+</svg>
